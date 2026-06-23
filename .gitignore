@@ -1,0 +1,9 @@
+# OpenCLI 运行期产物，不应该进版本库
+/node_modules/
+/.cache/
+/downloads/
+/wscn-articles/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
